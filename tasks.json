@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1768850477128",
+    "content": "task 2\ntask 3 \n    - 2 alone\nsomething after task 9\nreflection questions\nsection 5\n\n\nhave to look into everything its just a draft now gotta update it one by one ",
+    "category": "SoftSkill",
+    "createdAt": "2026-01-19T19:21:17.128Z",
+    "status": "pending",
+    "completedAt": null
+  },
+  {
+    "id": "1768853241038",
+    "content": "- python lan graph\n- fast api (swagger)\n- mongoDB\n- convert text to jason and save it in jason (step 1)\n\nEndPoints:\n- login,logout\n- token based\n- add users (6 )\n\nDetails to fetch from documents:\n- name\n- address\n\nModule 1: getting the raw Documents and saving it in data base\nModule 2: ocr to text(in json)\n\nmy work rn:\n- login (fast api swagger)\n- logout\n- file upload\n\n- repo and access\n\nhttps://github.com/Arshath-AD\nhttps://www.linkedin.com/in/arshath-ad-45b34830a/\nhttps://drive.google.com/drive/folders/1XVG180EzlaP8T9PGdppzzQKxmYCoXxPz?usp=drive_link",
+    "category": "Alumni_Projects",
+    "createdAt": "2026-01-19T20:07:21.038Z",
+    "status": "pending",
+    "completedAt": null
+  },
+  {
+    "id": "1768853391268",
+    "content": "TOPICS: (02.01.2026)\n- bagging \n- boosting\n- gini and entropy\t\n- k-nearest algorithm \n- k-means algo \n\nTOPICS TO COVER:\n- gini and entropy\n- Overfitting vs Underfitting\n- Bias vs Variance\n- k-means clustering \n- hierarchical clusters\n- standard scaler\n- one hot encoding \n- cross-validation\n- GridsearchCV\n- RandomsearchCV\n- L1,L2",
+    "category": "DataScience_SelfLearn",
+    "createdAt": "2026-01-19T20:09:51.268Z",
+    "status": "pending",
+    "completedAt": null
+  },
+  {
+    "id": "1768853656119",
+    "content": "from manikandan sir:\n   - time stap series \n   - reinforcement \n   - neural network",
+    "category": "DataScience_SelfLearn",
+    "createdAt": "2026-01-19T20:14:16.119Z",
+    "status": "pending",
+    "completedAt": null
+  },
+  {
+    "id": "1768853827783",
+    "content": "- gotta do a research on speech and stuff\n- and try implementing it on talkonauts\n",
+    "category": "Talkonauts",
+    "createdAt": "2026-01-19T20:17:07.783Z",
+    "status": "pending",
+    "completedAt": null
+  }
+]

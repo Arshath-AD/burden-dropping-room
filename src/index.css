@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+:root {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  /* Gold Arrow with Black Outline */
+  cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewport='0 0 24 24' style='fill:%23fbbf24;stroke:black;stroke-width:1.5px;'><path d='M2,2l0,18l5-5l5,8l3-2l-5-8l8,0Z'/></svg>") 2 2, auto;
+}
+
+/* Custom Pointer Cursor - Gold Hand */
+button,
+a,
+.cursor-pointer,
+[role="button"] {
+  cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' style='fill:%23fbbf24;stroke:black;stroke-width:1.5px;'><path d='M10,2C8.895,2,8,2.895,8,4v8H7c-1.105,0-2,0.895-2,2v5c0,1.105,0.895,2,2,2h8c1.105,0,2-0.895,2-2v-8h-1V4c0-1.105-0.895-2-2-2H10z M14,14h2v5h-2V14z' transform='translate(0,0) scale(0.9)'/></svg>") 8 2, pointer !important;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+*::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+* {
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Harry Potter Theme Headers */
+.hp-header-main {
+  font-family: 'Harry P', sans-serif;
+  background: none;
+  -webkit-background-clip: unset;
+  background-clip: unset;
+  color: #fbbf24;
+  text-shadow:
+    0 0 10px rgba(251, 191, 36, 0.8),
+    0 0 20px rgba(251, 191, 36, 0.5),
+    0 0 30px rgba(251, 191, 36, 0.3);
+  letter-spacing: 0.1em;
+  transform: scaleY(1.2);
+  /* The font is sometimes a bit short */
+}
+
+.hp-header-name {
+  font-family: 'Harry P', sans-serif;
+  color: #a3a3a3;
+  /* Silver/Grey */
+  text-shadow: 0 0 5px rgba(255, 255, 255, 0.2);
+  letter-spacing: 0.1em;
+}
+
+@keyframes color-shift {
+  0% {
+    filter: hue-rotate(0deg) blur(120px);
+    transform: scale(1);
+    opacity: 0.6;
+  }
+
+  25% {
+    opacity: 0.3;
+  }
+
+  50% {
+    filter: hue-rotate(180deg) blur(140px);
+    transform: scale(1.1);
+    opacity: 0.6;
+  }
+
+  75% {
+    opacity: 0.3;
+  }
+
+  100% {
+    filter: hue-rotate(360deg) blur(120px);
+    transform: scale(1);
+    opacity: 0.6;
+  }
+}
+
+.animate-color-shift {
+  animation: color-shift 15s infinite linear;
+}
+
+.animate-color-shift-delayed {
+  animation: color-shift 20s infinite linear reverse;
+}
+
+@keyframes text-color-shift {
+  0% {
+    filter: hue-rotate(0deg);
+  }
+
+  50% {
+    filter: hue-rotate(180deg);
+  }
+
+  100% {
+    filter: hue-rotate(360deg);
+  }
+}
+
+.animate-text-color-shift {
+  animation: text-color-shift 15s infinite linear;
+}
+
+.hover-animate-color-shift:hover {
+  animation: text-color-shift 3s infinite linear;
+}
