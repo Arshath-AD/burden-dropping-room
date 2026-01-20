@@ -4,6 +4,7 @@ import AddModal from './AddModal';
 import { useTasks } from '../context/TaskContext';
 import Card from './Card';
 import { motion, AnimatePresence } from 'framer-motion';
+import TitleBar from './TitleBar';
 
 const Layout: React.FC = () => {
     const [isModalOpen, setIsModalOpen] = useState(false);
@@ -48,7 +49,8 @@ const Layout: React.FC = () => {
     const categories = Array.from(new Set(tasks.map(t => t.category)));
 
     return (
-        <div className="min-h-screen w-full bg-[#121212] text-white relative overflow-x-hidden">
+        <div className="min-h-screen w-full bg-[#121212] text-white relative overflow-x-hidden pt-10">
+            <TitleBar />
             {/* Animated Background blobs */}
             <div className="fixed inset-0 z-0 overflow-hidden pointer-events-none">
                 <div className="absolute top-[-10%] left-[-10%] w-[600px] h-[600px] bg-purple-600/30 rounded-full animate-color-shift mix-blend-screen opacity-60" />

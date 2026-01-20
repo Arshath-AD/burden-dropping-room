@@ -122,3 +122,12 @@ a,
 .hover-animate-color-shift:hover {
   animation: text-color-shift 3s infinite linear;
 }
+
+/* Electron Drag Regions */
+.app-drag-region {
+  -webkit-app-region: drag;
+}
+
+.app-no-drag {
+  -webkit-app-region: no-drag;
+}

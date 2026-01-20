@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Check, X, Ban, Edit2, Trash2 } from 'lucide-react';
+import { Check, X, Ban } from 'lucide-react';
 import { type Task } from '../api';
 import { clsx } from 'clsx';
 import { twMerge } from 'tailwind-merge';

@@ -51,15 +51,50 @@ A digital sanctuary where you "drop" your mental loads (tasks) into specific dom
     npm install
     ```
 
-2.  **Enter the Room**
+2.  **Enter the Room (Web Mode)**
     ```bash
     npm run dev
     ```
 
-3.  **Drop a Burden**
-    -   Click **"Add New Domain"** or the **Disco +** button.
-    -   Type your domain (e.g., `Work`, `Life`).
-    -   `commit` your burden description.
+## 🖥️ Desktop App (Electron)
+
+The project includes a native Electron shell for a distraction-free experience.
+
+### Features
+-   **Borderless Window**: Custom frameless design with dark theme integration.
+-   **Traffic Light Controls**: Custom implementation of Close/Minimize/Maximize.
+-   **Offline Capable**: Runs entirely locally.
+
+### Development
+Launch the Electron app in dev mode (hot-reload enabled):
+```bash
+npm run dev
+```
+*(This starts both the Vite local server and the Electron main process)*
+
+### Build Installer (Linux)
+Generate standalone installers (`AppImage` & `.deb`):
+```bash
+npm run dist
+```
+The executables will be generated in `release/x.x.x/`:
+-   **AppImage**: `Burden Dropping Room-x.x.x.AppImage` (Portable)
+-   **.deb**: `burden-dropping-room_x.x.x_amd64.deb` (Native Install)
+
+### Installation (.deb)
+```bash
+sudo dpkg -i release/x.x.x/burden-dropping-room_x.x.x_amd64.deb
+burden-dropping-room
+```
+
+## 💾 Data Persistence
+-   **Web Mode**: Uses `server.js` (localhost:3001) for data.
+-   **Desktop Mode**: Uses **Offline IPC**. Tasks are saved directly to your system's `AppData` folder (`tasks.json`). No server required.
+
+## 🔮 Drop a Burden
+1.  Click **"Add New Domain"** or the **Disco +** button.
+2.  Type your domain (e.g., `Work`, `Life`).
+3.  `commit` your burden description.
 
 ## 🎩 Customizations
 
